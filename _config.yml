@@ -1,0 +1,18 @@
+title: Netskope Technical Publications Style Guide
+description: Writing, formatting, and language standards for Netskope product documentation
+baseurl: "/netskope-style-guide"
+url: "https://ns-kborole.github.io"
+
+theme: just-the-docs
+
+plugins:
+  - jekyll-feed
+
+aux_links:
+  "Netskope Docs":
+    - "https://docs.netskope.com"
+
+search_enabled: true
+heading_anchors: true
+
+color_scheme: light
