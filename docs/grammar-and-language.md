@@ -16,17 +16,7 @@ Write in English. Do not use Latin terms or abbreviations when an English equiva
 | among others | et al. |
 | note that | N.B. |
 
-### 4.2 Active Voice
-
-Use the active voice. It is shorter, more direct, and easier to translate.
-
-| ✔ Do | ✘ Don't |
-|---|---|
-| The client downloads the image. | The image is downloaded by the client. |
-| Click **Cancel** to exit. | The **Cancel** button should be clicked. |
-| The dialog box appears. | The dialog box is displayed. |
-
-### 4.3 Present Tense
+### 4.2 Present Tense
 
 Write in the present tense. Exceptions:
 
@@ -39,17 +29,18 @@ Write in the present tense. Exceptions:
 | The dialog box appears. | The dialog box will appear. |
 | The system blocks the request. | The system will block the request. |
 
-### 4.4 Second Person
+### 4.3 Second Person
 
-Address the reader directly using 'you'. Use third person only when describing actions the system performs.
+Address the reader directly using "you". Use third person only when describing actions the user, admin/administrator, or system performs. Do not use "customer" or "end user" to refer to the reader — these create distance and are ambiguous when the documentation is processed by AI tools or translated.
 
-| ✔ Do | ✘ Don't |
+| Do | Don't |
 |---|---|
-| You can configure RBAC in the **Settings** page. | The tenant allows admins to configure RBAC. |
-| Click **Save** to apply your changes. | The **Save** button applies the configuration. |
-| The system blocks traffic from non-compliant applications. | Admins can click **Save** to apply changes. |
+| You can configure RBAC in the Settings page. | The tenant allows admins to configure RBAC. |
+| Click Save to apply your changes. | The user should click Save to apply changes. |
+| The system blocks traffic from non-compliant applications. | The customer can configure RBAC in the Settings page. |
+| Configure the policy for your environment. | End users must configure the policy for their environment. |
 
-### 4.5 Gender-Neutral Language
+### 4.4 Gender-Neutral Language
 
 All documentation must use gender-neutral language. Use one of these approaches:
 
@@ -60,10 +51,10 @@ All documentation must use gender-neutral language. Use one of these approaches:
 | ✔ Do | ✘ Don't |
 |---|---|
 | Users must create their new password. | He/she must create a new password. |
-| Create your new password. | The administrator must update his password. |
-| Each administrator can configure their own profile. | Each admin should update her profile. |
+| Create your new password. | The customer must create a new password. |
+| Each administrator can configure their own profile. | End users should update their profile. |
 
-### 4.6 Articles
+### 4.5 Articles
 
 Always include articles (a, an, the). Omitting them reduces clarity and reads as non-native English.
 
@@ -72,8 +63,9 @@ Always include articles (a, an, the). Omitting them reduces clarity and reads as
 | Choose **Edit** from the **File** menu. | Choose **Edit** from File menu. |
 | Select the policy from the list. | Select policy from list. |
 | Click the **Save** button. | Click Save button. |
+| Navigate to the Policies page. | Navigate to Policies page. |
 
-### 4.7 Serial (Oxford) Comma
+### 4.6 Serial (Oxford) Comma
 
 Always use the serial comma in lists of three or more items.
 
@@ -82,7 +74,7 @@ Always use the serial comma in lists of three or more items.
 | The settings include users, groups, and policies. | The settings include users, groups and policies. |
 | Configure users, assign roles, and set permissions. | Configure users, assign roles and set permissions. |
 
-### 4.8 Parallelism
+### 4.7 Parallelism
 
 Use parallel grammatical structure in headings, list items, and procedures.
 
@@ -91,8 +83,16 @@ Use parallel grammatical structure in headings, list items, and procedures.
 | Configure users, assign roles, and set permissions. | Configure users, role assignment, and then you set permissions. |
 | Creating a Policy / Editing a Policy / Deleting a Policy | Creating a Policy / How to Edit Policies / Delete Policy |
 
-### 4.9 Consistency
+### 4.8 Consistency
 
-Use one term for each concept throughout a document and across the documentation set. Do not substitute synonyms for variety. If a UI element is labelled **Save**, always call it **Save** — not **Submit** or **Confirm**.
+Use one term for each concept throughout a document and across the documentation set. Do not substitute synonyms for variety.
+
+For UI elements, always use the exact label shown in the product UI — do not paraphrase or substitute. If the UI says **Save**, write **Save**. If the UI says **Confirm**, write **Confirm**. Changing UI labels in documentation causes confusion when readers try to locate the element on screen.
+
+| Do | Don't |
+|---|---|
+| Click **Save**. | Click **Submit** or **Confirm** (when the UI label says Save). |
+| Select **Enable Policy**. | Select **Turn On Policy** (when the UI label says Enable Policy). |
+| Click **Add Rule**. | Click **Create Rule** or **New Rule** (when the UI label says Add Rule). |
 
 ---

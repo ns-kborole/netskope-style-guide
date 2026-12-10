@@ -15,7 +15,7 @@ nav_order: 2
 
 ### 2.2 Product and Feature Names
 
-Capitalise a feature name when referring to a specific, branded Netskope product or feature. Use lowercase for the general concept.
+Capitalize a feature name when referring to a specific, branded Netskope product or feature. Use lowercase for the general concept.
 
 | Usage | Example |
 |---|---|
@@ -30,7 +30,7 @@ Capitalise a feature name when referring to a specific, branded Netskope product
 
 Logos are not used inside documentation articles. The Netskope logo appears only in the top navigation of the documentation site, positioned in front of the product name. The PM team supplies the logo asset to the Technical Publications team for placement in the navigation. Writers do not add logos to article content.
 
-### 2.4 Colour Palette
+### 2.4 Color Palette
 
 Colour is fully controlled by the WordPress theme. Writers do not manually apply colours. Admonition boxes, callout styles, and all UI components use the default WordPress block colours defined by the theme. No manual colour configuration is required or permitted.
 
@@ -40,6 +40,6 @@ Typography is fully controlled by the WordPress theme. Writers do not manually s
 
 ### 2.6 Trademark and Legal Notices
 
-Use the registered trademark symbol (®) on first mention of Netskope in formal documents such as white papers and data sheets. For standard product documentation articles, follow current guidance from the Legal team.
+Use the registered trademark symbol (®) on first mention of Netskope in formal documents such as white papers and data sheets. For questions about trademark usage or legal notices in documentation, contact legal@netskope.com.
 
 ---

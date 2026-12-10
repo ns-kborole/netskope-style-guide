@@ -6,7 +6,7 @@ nav_order: 1
 
 This style guide defines the writing, formatting, and language standards for all Netskope product documentation. It applies to the Technical Publications team and any contributor who creates or reviews customer-facing content.
 
-These are guidelines, not rigid rules. Use your judgment. When in doubt, prioritise clarity and consistency over convention.
+These are guidelines, not rigid rules. Use your judgment. When in doubt, prioritize clarity and consistency over convention.
 
 ### 1.1 Purpose
 
@@ -35,6 +35,6 @@ All documentation is authored and published using WordPress. Writers apply style
 
 ### 1.5 AI Assistance
 
-This guide intendes to serve as context for AI review tools — provide it as reference when asking an AI to review a draft.
+This guide intends to serve as context for AI review tools — provide it as reference when asking an AI to review a draft.
 
 ---

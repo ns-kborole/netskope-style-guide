@@ -16,6 +16,11 @@ Use quotation marks for direct quotations only. Do not use them for UI elements,
 ### 9.2 Apostrophes
 
 Use typographic apostrophes, not foot marks. Verify when copying and pasting between tools.
+For example:
+- Netskope’s documentation
+- You’re configuring the policy.
+- It’s a required field.
+
 
 ### 9.3 Emphasis
 
