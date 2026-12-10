@@ -41,19 +41,7 @@ Netskope features are either in Beta or General Availability (GA). Each stage re
 
 **Beta**
 
-Beta features are available to customers who request early access. Use this banner at the top of every Beta documentation page:
-
-> **ℹ️ INFO**
-> This feature is in Beta. Contact your Sales Representative or Netskope Support to enable this feature.
-
-Use this text in the release notes New Features section when listing a Beta feature:
-
-> **ℹ️ INFO**
-> This feature is in Beta currently. Contact your Sales Representative or Netskope Support to enable this feature.
-
-In the release notes feature list, append `(Beta)` in parentheses after the feature name:
-
-- Transaction Events Field — Format 4 (Beta)
+Beta features are available to customers who request early access. Check the Beta option in the release notes EA page to mark an item as Beta.
 
 **General Availability (GA)**
 
@@ -63,11 +51,15 @@ No availability banner is required for features at General Availability. In the 
 
 **End of Life / End of Support (EOL/EOS)**
 
-EOL and EOS announcements have their own article type on docs.netskope.com. When documenting a deprecation:
+EOL and EOS announcements have their own article format on docs.netskope.com. When documenting a deprecation:
 
-- State the feature name, the version it is deprecated in, and the version it will be removed.
+- State the feature name, the version it is deprecated in, and the date it will be removed.
 - Link to the EOL/EOS announcements page.
 - Update the affected feature articles with a deprecation notice.
+
+See Section 20. Deprecated Content for details.
+
+---
 
 ### 13.5 Approved Terminology List
 
@@ -76,10 +68,26 @@ The following terms are approved or rejected for use in Netskope documentation. 
 | Approved Term | Rejected Synonyms | Notes |
 |---|---|---|
 | Beta | Preview, Early Access | Use 'Beta' exactly as written. Append (Beta) in release notes. |
-| General Availability / GA | Generally Available | Use full term on first mention. Abbreviate to GA after. |
+| General Availability (GA) | Generally Available | Use full term on first mention. Abbreviate to GA after. |
 | dialog box | dialog, dialogue, popup | Always two words, lowercase. |
 | select | tick, check (for checkboxes) | Use 'select' for checkboxes; 'click' for buttons. |
 | enable / disable | turn on / turn off (for UI toggles) | Either form is acceptable for toggles; be consistent within an article. |
 | Netskope tenant | instance, environment | Use 'tenant' when referring to the customer's Netskope environment. |
+| choose | pick, opt for | Use when asking the reader to make a selection from a list or menu. |
+| allowlist | whitelist | Use for lists of permitted IPs, domains, URLs, or apps. |
+| blocklist, denylist | blacklist | Use for lists of blocked IPs, domains, URLs, or apps. |
+| primary, main | master | Use in database relationships and steering configurations. |
+| secondary, replica | slave | Use in database relationships and device configurations. |
+| main branch | master branch | Use when referencing Git or version control. |
+| drop, discard, null route | blackhole | Use in network routing and traffic steering contexts. |
+| on-path attack | man-in-the-middle, MITM | Use when describing this category of security attack. |
+| stop, terminate | kill | Use in CLI commands and process management. |
+| confidence check, smoke test | sanity check | Use in QA and testing procedures. |
+| legacy, previously approved | grandfathered | Use in policy exceptions and licence terms. |
+| built-in, default, core | native | Use in feature and integration descriptions. |
+| limit, restrict, degrade | cripple | Use when describing feature limitations or licence restrictions. |
+| stop, cancel, terminate | abort | Use in CLI commands and API operations. |
+| unresponsive, stalled | hung | Use when describing system or client states. |
+| FedRAMP tenant, PBMM tenant | GovCloud, Compliance Stack, Compliance Environment, Compliance Account, Gov tenant | FedRAMP is the US government cloud environment; PBMM is the Canadian equivalent. Always use the specific term — do not combine them unless both apply. |
 
 ---

@@ -15,6 +15,7 @@ On first mention in an article, spell out the full term followed by the abbrevia
 | Abbreviation | Full Term |
 |---|---|
 | AI | Artificial Intelligence |
+| API| Application Programming Interface |
 | CASB | Cloud Access Security Broker |
 | CCI | Cloud Confidence Index |
 | CCL | Cloud Confidence Level |

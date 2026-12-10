@@ -11,10 +11,9 @@ This section covers all visible text in the Netskope tenant UI: tooltips, labels
 - Write in present tense.
 - Write in second person when describing what the administrator does.
 - Write in third person when describing what the system does.
-- Use contractions freely — they are more natural and conversational.
 - Do not use polite filler words: 'please', 'kindly', 'thank you'.
-- Bold navigation elements.
 - Do not use all caps. Use bold to emphasise.
+- Use bold for UI navigation elements only.
 
 ### 12.2 Tooltips
 
@@ -52,7 +51,7 @@ Bold all navigation items. Do not use quotation marks around navigation elements
 
 | ✔ Do | ✘ Don't |
 |---|---|
-| Click **Settings > Policies > Add Policy**. | Click on the "Settings" button. |
+| Click **Settings** > **Policies** > **Add Policy**. | Click on the "Settings" button. |
 | From the **File** menu, click **Save**. | Choose 'Add Policy' from Policies. |
 
 ### 12.6 Reports
@@ -72,5 +71,19 @@ Bold all navigation items. Do not use quotation marks around navigation elements
 ### 12.7 Referencing UI Text in Documentation
 
 When referencing a UI label in documentation, match the capitalisation, spacing, and punctuation of the UI exactly — including any unusual capitalisation. Exception: do not replicate typographic errors; instead, document the text as it appears and raise a bug report to fix the UI.
+
+### 12.8 Referencing UI Text in Documentation
+
+When referencing a UI label in documentation, match the spacing and punctuation of the UI exactly. For capitalisation, follow these rules:
+
+- Do not replicate typographic errors — document the correct spelling and raise a bug report to fix the UI.
+- For hyphenated terms, mirror the UI capitalisation exactly even if it differs from Title Case rules. For example, if the UI shows **Real-time Protection**, write **Real-time Protection**. See Section 5.2 for heading capitalisation rules.
+- Do not replicate ALL CAPS from the UI. Convert to Title Case when referencing it in documentation. ALL CAPS in navigation paths and procedures are difficult to read and inconsistent with documentation standards.
+
+| Do | Don't |
+|---|---|
+| Click **Settings** > **Policies** > **File Profiles**. | Click **Settings** > **POLICIES** > **FILE PROFILES**. |
+
+This applies to both Netskope UI and third-party UI references.
 
 ---

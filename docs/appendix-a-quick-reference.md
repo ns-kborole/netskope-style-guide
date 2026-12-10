@@ -26,7 +26,7 @@ Use this appendix as a fast lookup for the most frequently referenced rules.
 |---|---|
 | Numbers 1–9 | Spell out in body text |
 | Numbers 10+ | Use numerals |
-| Date format | `dd/mm/yyyy` |
+| Date format | mmm/dd/yyyy eg. Jun/12/2026. |
 | Version format | Release 133 (Dec 2025) |
 | Percentages | 95%, not '95 percent' |
 | File sizes | KB, MB, GB, TB |
@@ -36,7 +36,7 @@ Use this appendix as a fast lookup for the most frequently referenced rules.
 
 | Element | Format |
 |---|---|
-| Navigation items (menus, buttons, tabs, fields) | Bold |
+| UI/Navigation elements (menus, buttons, tabs, fields) | Bold |
 | Emphasis | Bold (not italics, not all caps) |
 | Code, commands, file paths | Inline code format |
 | Tooltips and labels | Sentence case, no end punctuation |
@@ -48,8 +48,8 @@ Use this appendix as a fast lookup for the most frequently referenced rules.
 
 | Stage | Banner wording (exact) |
 |---|---|
-| Beta — page banner | This feature is in Beta. Contact your Sales Representative or Support to enable this feature. |
-| Beta — release notes | This feature is in Beta currently. Contact your Sales Representative or Support to enable this feature. |
+| Beta — page banner | This is a beta feature. Contact your Netskope sales representative or support team to enable it. |
+| Beta — release notes | This is a beta feature. Contact your Netskope sales representative or support team to enable it. |
 | GA | No banner required. Append (GA) to the feature name in release notes when the feature transitions from Beta to GA. |
 
 ### Admonition Decision Guide
@@ -58,8 +58,6 @@ Use this appendix as a fast lookup for the most frequently referenced rules.
 |---|---|
 | The information is helpful but not required to complete the task. | NOTE |
 | The action can cause data loss, a security risk, or irreversible behaviour. | WARNING |
-| You want to provide background context or a related concept. | INFO |
-| You are documenting an error state, message, or known issue. | ERROR |
 
 ### WordPress Publishing Checklist
 

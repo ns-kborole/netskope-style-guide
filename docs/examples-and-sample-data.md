@@ -16,8 +16,11 @@ Obscure real domain names in screenshots and output samples. Use IANA-reserved e
 
 Never include real API keys, passwords, tokens, or credentials in documentation or examples. Replace with clearly marked placeholders such as `YOUR_API_KEY` or `<api-key>`.
 
-> **⚠️ WARNING**
+> **WARNING**
 > Never publish real credentials, even in internal drafts or sample files.
+
+> **TIP**
+> Use the Stitch skill in Claude to automatically detect and replace confidential information in screenshots before publishing. Stitch identifies sensitive data such as IP addresses, email addresses, usernames, and tenant URLs, and replaces them with approved dummy values.
 
 ### 14.3 CLI Examples
 
