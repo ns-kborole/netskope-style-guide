@@ -8,7 +8,7 @@ nav_order: 0
 
 Writing, formatting, and language standards for all Netskope product documentation and release notes published on docs.netskope.com.
 
-**Version 1.0** · Netskope Technical Publications Team · Last Reviewed: June 2026
+**Version 1.1** · Netskope Technical Publications Team · Last Reviewed: December 2026
 
 ---
 
