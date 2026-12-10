@@ -12,15 +12,14 @@ nav_order: 16
 
 ### 16.2 Acronyms
 
-- Spell out the full term on first mention, followed by the acronym in parentheses: Cloud Access Security Broker (CASB).
+- Spell out the full term on first mention in each article, followed by the acronym in parentheses: Cloud Access Security Broker (CASB).
 - Use the acronym alone for all subsequent mentions in the same article.
 - Do not introduce an acronym if you use it only once — use the full term throughout.
 
 ### 16.3 Common Netskope Acronyms
 
-The acronyms are widely used by Netskope's audience. Spell them out on first use, then abbreviate.
+A comprehensive list of approved Netskope acronyms, abbreviations, and product-specific terms is maintained in Appendix B of this style guide. Spell out each term on first mention in an article, then use the acronym for all subsequent mentions.
 
-> **📝 NOTE**
-> The Technical Publications team maintains a full acronym reference — ask your team for the current list.
+See [Appendix B: Acronyms, Abbreviations, and Product Names](#appendix-b-acronyms-abbreviations-and-product-names) to learn more.
 
 ---

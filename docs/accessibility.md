@@ -10,7 +10,7 @@ Netskope documentation is translated into French and Japanese via AI translation
 
 - Use simple, plain language. Avoid idioms, slang, and culturally specific references.
 - Keep sentences short. Long, complex sentences are harder to translate accurately.
-- Use active voice. Passive constructions are more likely to be mistranslated.
+- Use an active voice. Passive constructions are more likely to be mistranslated.
 - Be consistent with terminology. Inconsistent terms confuse both readers and AI translation systems.
 
 ### 26.2 Alt Text for Images

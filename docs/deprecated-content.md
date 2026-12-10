@@ -7,8 +7,8 @@ nav_order: 20
 ### 20.1 Deprecation Process
 
 - PM owns the deprecation decision and notifies Tech Pubs.
-- Tech Pubs must add a deprecation warning at least 6 months before the actual deprecation date.
 - The deprecation warning goes into the release notes AND as a banner on the affected documentation page at the same time.
+- Include this deprecation notice in: https://docs.netskope.com/en/netskope-product-eol-announcements.
 
 ### 20.2 Deprecation Banner
 
@@ -32,5 +32,9 @@ In release notes, list deprecated features in a dedicated **Deprecated Features*
 - Do not delete a deprecated article immediately — keep it published with the deprecation banner until the feature is fully removed.
 - When the feature is removed, unpublish the article and redirect the URL to the nearest relevant replacement article.
 - Raise a documentation ticket to track the removal.
+
+### 20.5 Update EOL/EOS Page
+
+- Include the deprecation notice in: https://docs.netskope.com/en/netskope-product-eol-announcements 
 
 ---

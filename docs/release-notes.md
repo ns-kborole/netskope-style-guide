@@ -11,7 +11,7 @@ Netskope release notes use the following tab structure in WordPress:
 1. What's New
 2. Fixed Issues
 3. Known Issues
-4. Deprecated Feature
+4. (optional) Deprecated Feature
 
 ### 25.2 Tense by Section
 
@@ -40,7 +40,7 @@ Append the availability stage label in parentheses after the feature name in the
 - Multiple IDPs with Browser Access (Beta)
 - Next Generation API Data Protection — General Availability (GA) of Box
 
-Follow each labelled feature with the appropriate availability banner text. See [Section 13.4](#134-feature-availability-stages) for the exact wording.
+For Beta features, check the Beta option in the release notes EA page to mark the item as Beta. For GA features, no banner is required. Follow the guidance in Section 13.4 for the exact wording and process for each availability stage.
 
 ### 25.5 Hotfix Versions
 

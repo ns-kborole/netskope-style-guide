@@ -32,26 +32,21 @@ Before publishing, check the article's mobile appearance in WordPress. Verify th
 - Admonition boxes render correctly.
 - Code blocks scroll horizontally rather than wrapping awkwardly.
 
-### 27.4 Review and Approval Process
+### 27.4 Localization
 
-The documentation review process at Netskope is:
-
-1. Writer researches the feature using PRDs, use cases, Figma designs, demos, and hands-on tenant testing.
-2. Writer produces a draft in Google Docs.
-3. Engineering SME reviews the draft in Google Docs for technical accuracy.
-4. PM reviews the draft in Google Docs for completeness and alignment with product intent.
-5. Writer addresses feedback, then publishes directly in WordPress.
-
-There is no mandatory peer review step between writers — AI review tools are used for that purpose. For urgent feature fixes, the PM or engineering lead defines the timeline.
-
-### 27.5 Localisation
-
-Netskope documentation is translated into French and Japanese using AI translation. Writers do not manage the translation process, but writing quality directly affects translation accuracy.
+Netskope documentation is translated into French and Japanese using ML translation. Writers do not manage the translation process, but writing quality directly affects translation accuracy.
 
 - Use simple, plain language. Avoid idioms, metaphors, and culturally specific examples.
 - Keep sentences short and grammatically straightforward.
 - Use consistent terminology throughout.
 - Avoid passive constructions where possible.
 - Do not embed important information only in images — translated docs may not include re-translated images.
+
+### 27.6 WordPress Block Editor Rules
+
+- Use only the default WordPress blocks provided by the theme. Do not create custom styled boxes, custom HTML blocks, or manually override block styles.
+- Do not apply inline CSS or custom styling to any block.
+- For admonitions, use the default Note, Warning, Info, and Error blocks. Do not recreate these using custom HTML or styled paragraphs.
+
 
 ---
