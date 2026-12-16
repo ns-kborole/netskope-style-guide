@@ -1,5 +1,5 @@
 ---
-title: UI Text
+title: "12. UI Text"
 layout: default
 nav_order: 12
 ---

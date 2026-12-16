@@ -1,5 +1,5 @@
 ---
-title: About This Guide
+title: "1. About This Guide"
 layout: default
 nav_order: 1
 ---

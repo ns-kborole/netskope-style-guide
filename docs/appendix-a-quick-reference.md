@@ -1,5 +1,5 @@
 ---
-title: Appendix A: Quick Reference
+title: "Appendix A: Quick Reference"
 layout: default
 nav_order: 29
 ---

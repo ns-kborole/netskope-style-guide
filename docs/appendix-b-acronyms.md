@@ -1,5 +1,5 @@
 ---
-title: Appendix B: Acronyms, Abbreviations, and Product Names
+title: "Appendix B: Acronyms, Abbreviations, and Product Names"
 layout: default
 nav_order: 30
 ---

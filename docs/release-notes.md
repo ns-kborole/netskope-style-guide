@@ -1,5 +1,5 @@
 ---
-title: Release Notes
+title: "25. Release Notes"
 layout: default
 nav_order: 25
 ---

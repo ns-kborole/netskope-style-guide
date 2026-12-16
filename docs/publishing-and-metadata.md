@@ -1,5 +1,5 @@
 ---
-title: Publishing and Metadata
+title: "27. Publishing and Metadata"
 layout: default
 nav_order: 27
 ---

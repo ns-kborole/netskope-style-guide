@@ -1,5 +1,5 @@
 ---
-title: Formatting
+title: "10. Formatting"
 layout: default
 nav_order: 10
 ---
