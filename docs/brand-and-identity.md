@@ -1,5 +1,5 @@
 ---
-title: Brand and Identity
+title: "2. Brand and Identity"
 layout: default
 nav_order: 2
 ---

@@ -1,5 +1,5 @@
 ---
-title: Prerequisites and Verification
+title: "17. Prerequisites and Verification"
 layout: default
 nav_order: 17
 ---

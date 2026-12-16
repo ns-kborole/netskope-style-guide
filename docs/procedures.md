@@ -1,5 +1,5 @@
 ---
-title: Procedures
+title: "7. Procedures"
 layout: default
 nav_order: 7
 ---

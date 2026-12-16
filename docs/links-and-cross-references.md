@@ -1,5 +1,5 @@
 ---
-title: Links and Cross-References
+title: "24. Links and Cross-References"
 layout: default
 nav_order: 24
 ---

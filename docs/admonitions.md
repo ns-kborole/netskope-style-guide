@@ -1,5 +1,5 @@
 ---
-title: Admonitions
+title: "8. Admonitions"
 layout: default
 nav_order: 8
 ---

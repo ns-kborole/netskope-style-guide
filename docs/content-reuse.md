@@ -1,5 +1,5 @@
 ---
-title: Content Reuse
+title: "21. Content Reuse"
 layout: default
 nav_order: 21
 ---

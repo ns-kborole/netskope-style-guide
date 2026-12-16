@@ -1,5 +1,5 @@
 ---
-title: Document Structure
+title: "5. Document Structure"
 layout: default
 nav_order: 5
 ---

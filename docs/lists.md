@@ -1,5 +1,5 @@
 ---
-title: Lists
+title: "6. Lists"
 layout: default
 nav_order: 6
 ---

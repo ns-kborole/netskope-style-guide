@@ -1,5 +1,5 @@
 ---
-title: Deprecated Content
+title: "20. Deprecated Content"
 layout: default
 nav_order: 20
 ---
