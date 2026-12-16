@@ -70,10 +70,6 @@ Bold all navigation items. Do not use quotation marks around navigation elements
 
 ### 12.7 Referencing UI Text in Documentation
 
-When referencing a UI label in documentation, match the capitalisation, spacing, and punctuation of the UI exactly — including any unusual capitalisation. Exception: do not replicate typographic errors; instead, document the text as it appears and raise a bug report to fix the UI.
-
-### 12.8 Referencing UI Text in Documentation
-
 When referencing a UI label in documentation, match the spacing and punctuation of the UI exactly. For capitalisation, follow these rules:
 
 - Do not replicate typographic errors — document the correct spelling and raise a bug report to fix the UI.
